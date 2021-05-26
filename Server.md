@@ -1,4 +1,4 @@
-# Server aufsetzen
+## Server aufsetzen
 
 ## Installieren der benötigten Packete
 
